@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service definition for MRP report'
+define service ZSRV_DEF_MRP {
+  expose ZCds_i_mrp;
+}
